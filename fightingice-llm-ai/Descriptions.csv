@@ -1,0 +1,42 @@
+Action,Description
+FORWARD_WALK,A forward walk
+DASH,A dash
+BACK_STEP,A back step
+CROUCH,A crouch
+JUMP,A jump
+FOR_JUMP,A forward jump
+BACK_JUMP,A back jump
+STAND_GUARD,Guard a middle attack
+CROUCH_GUARD,Guard a lower attack
+AIR_GUARD,Guard during in the air
+STAND_A,A light punch
+STAND_B,A light kick
+THROW_A,A light throw
+THROW_B,A hard throw
+CROUCH_A,A lower light punch
+CROUCH_B,A lower light kick
+STAND_FA,A hard punch
+STAND_FB,A higher hard kick
+CROUCH_FA,A higher hard punch
+CROUCH_FB,A lower hard kick
+STAND_F_D_DFA,A medium uppercut
+STAND_F_D_DFB,A hard uppercut
+STAND_D_DB_BA,A jump and strike
+STAND_D_DB_BB,A slide kick
+STAND_D_DF_FA,Throws a light fire ball
+STAND_D_DF_FB,Throws a heavy fire ball
+STAND_D_DF_FC,Throws a special fire ball
+AIR_A,A light overhead punch in the air
+AIR_B,A light overhead kick in the air
+AIR_DA,A lower light punch in the air
+AIR_DB,A lower light kick in the air
+AIR_FA,A medium overhead punch in the air
+AIR_FB,A medium overhead kick in the air
+AIR_UA,A higher hard punch in the air
+AIR_UB,A higher hard kick in the air
+AIR_F_D_DFA,A light punch with forward movement in the air
+AIR_F_D_DFB,A light kick with forward movement in the air
+AIR_D_DB_BA,A hard punch with forward movement in the air
+AIR_D_DB_BB,A hard kick with forward movement in the air
+AIR_D_DF_FA,Throws a light fire ball in the air
+AIR_D_DF_FB,Throws a heavy fire ball in the air

@@ -1,0 +1,506 @@
+[
+    {
+        "Action": "NEUTRAL",
+        "Description": "NEUTRAL",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "STAND",
+        "Description": "STAND",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "FORWARD_WALK",
+        "Description": "A forward walk",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "DASH",
+        "Description": "A dash",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "BACK_STEP",
+        "Description": "A back step",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "CROUCH",
+        "Description": "A crouch",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "JUMP",
+        "Description": "A jump",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "FOR_JUMP",
+        "Description": "A forward jump",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "BACK_JUMP",
+        "Description": "A back jump",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "AIR",
+        "Description": "AIR",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "STAND_GUARD",
+        "Description": "Guard a middle attack",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "CROUCH_GUARD",
+        "Description": "Guard a lower attack",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "AIR_GUARD",
+        "Description": "Guard during in the air",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "STAND_GUARD_RECOV",
+        "Description": "STAND_GUARD_RECOV",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "CROUCH_GUARD_RECOV",
+        "Description": "CROUCH_GUARD_RECOV",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "AIR_GUARD_RECOV",
+        "Description": "AIR_GUARD_RECOV",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "STAND_RECOV",
+        "Description": "STAND_RECOV",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "CROUCH_RECOV",
+        "Description": "CROUCH_RECOV",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "AIR_RECOV",
+        "Description": "AIR_RECOV",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "CHANGE_DOWN",
+        "Description": "CHANGE_DOWN",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "DOWN",
+        "Description": "DOWN",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "RISE",
+        "Description": "RISE",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "LANDING",
+        "Description": "LANDING",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "THROW_A",
+        "Description": "A light throw",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 2,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 10
+    },
+    {
+        "Action": "THROW_B",
+        "Description": "A hard throw",
+        "attack.GiveEnergy": 20,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 5,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 20
+    },
+    {
+        "Action": "THROW_HIT",
+        "Description": "THROW_HIT",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "THROW_SUFFER",
+        "Description": "THROW_SUFFER",
+        "attack.GiveEnergy": 0,
+        "attack.GuardAddEnergy": 0,
+        "attack.HitAddEnergy": 0,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 0
+    },
+    {
+        "Action": "STAND_A",
+        "Description": "A light punch",
+        "attack.GiveEnergy": 5,
+        "attack.GuardAddEnergy": 1,
+        "attack.HitAddEnergy": 2,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 5
+    },
+    {
+        "Action": "STAND_B",
+        "Description": "A light kick",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 2,
+        "attack.HitAddEnergy": 5,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 10
+    },
+    {
+        "Action": "CROUCH_A",
+        "Description": "A lower light punch",
+        "attack.GiveEnergy": 5,
+        "attack.GuardAddEnergy": 1,
+        "attack.HitAddEnergy": 3,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 5
+    },
+    {
+        "Action": "CROUCH_B",
+        "Description": "A lower light kick",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 2,
+        "attack.HitAddEnergy": 5,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 10
+    },
+    {
+        "Action": "AIR_A",
+        "Description": "A light overhead punch in the air",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 1,
+        "attack.HitAddEnergy": 5,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 8
+    },
+    {
+        "Action": "AIR_B",
+        "Description": "A light overhead kick in the air",
+        "attack.GiveEnergy": 20,
+        "attack.GuardAddEnergy": 2,
+        "attack.HitAddEnergy": 10,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 10
+    },
+    {
+        "Action": "AIR_DA",
+        "Description": "A lower light punch in the air",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 2,
+        "attack.HitAddEnergy": 8,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 8
+    },
+    {
+        "Action": "AIR_DB",
+        "Description": "A lower light kick in the air",
+        "attack.GiveEnergy": 20,
+        "attack.GuardAddEnergy": 4,
+        "attack.HitAddEnergy": 10,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 10
+    },
+    {
+        "Action": "STAND_FA",
+        "Description": "A hard punch",
+        "attack.GiveEnergy": 5,
+        "attack.GuardAddEnergy": 1,
+        "attack.HitAddEnergy": 4,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 8
+    },
+    {
+        "Action": "STAND_FB",
+        "Description": "A higher hard kick",
+        "attack.GiveEnergy": 20,
+        "attack.GuardAddEnergy": 3,
+        "attack.HitAddEnergy": 10,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 12
+    },
+    {
+        "Action": "CROUCH_FA",
+        "Description": "A higher hard punch",
+        "attack.GiveEnergy": 5,
+        "attack.GuardAddEnergy": 1,
+        "attack.HitAddEnergy": 4,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 8
+    },
+    {
+        "Action": "CROUCH_FB",
+        "Description": "A lower hard kick",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 2,
+        "attack.HitAddEnergy": 10,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 12
+    },
+    {
+        "Action": "AIR_FA",
+        "Description": "A medium overhead punch in the air",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 2,
+        "attack.HitAddEnergy": 5,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 10
+    },
+    {
+        "Action": "AIR_FB",
+        "Description": "A medium overhead kick in the air",
+        "attack.GiveEnergy": 20,
+        "attack.GuardAddEnergy": 4,
+        "attack.HitAddEnergy": 10,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 12
+    },
+    {
+        "Action": "AIR_UA",
+        "Description": "A higher hard punch in the air",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 2,
+        "attack.HitAddEnergy": 8,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 10
+    },
+    {
+        "Action": "AIR_UB",
+        "Description": "A higher hard kick in the air",
+        "attack.GiveEnergy": 20,
+        "attack.GuardAddEnergy": 4,
+        "attack.HitAddEnergy": 10,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 20
+    },
+    {
+        "Action": "STAND_D_DF_FA",
+        "Description": "Throws a light fire ball",
+        "attack.GiveEnergy": 5,
+        "attack.GuardAddEnergy": 5,
+        "attack.HitAddEnergy": 3,
+        "attack.GuardDamage": 2,
+        "attack.HitDamage": 5
+    },
+    {
+        "Action": "STAND_D_DF_FB",
+        "Description": "Throws a heavy fire ball",
+        "attack.GiveEnergy": 20,
+        "attack.GuardAddEnergy": 6,
+        "attack.HitAddEnergy": 10,
+        "attack.GuardDamage": 8,
+        "attack.HitDamage": 20
+    },
+    {
+        "Action": "STAND_F_D_DFA",
+        "Description": "A medium uppercut",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 2,
+        "attack.HitAddEnergy": 5,
+        "attack.GuardDamage": 2,
+        "attack.HitDamage": 10
+    },
+    {
+        "Action": "STAND_F_D_DFB",
+        "Description": "A hard uppercut",
+        "attack.GiveEnergy": 30,
+        "attack.GuardAddEnergy": 6,
+        "attack.HitAddEnergy": 20,
+        "attack.GuardDamage": 8,
+        "attack.HitDamage": 40
+    },
+    {
+        "Action": "STAND_D_DB_BA",
+        "Description": "A jump and strike",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 2,
+        "attack.HitAddEnergy": 5,
+        "attack.GuardDamage": 2,
+        "attack.HitDamage": 10
+    },
+    {
+        "Action": "STAND_D_DB_BB",
+        "Description": "A slide kick",
+        "attack.GiveEnergy": 30,
+        "attack.GuardAddEnergy": 6,
+        "attack.HitAddEnergy": 15,
+        "attack.GuardDamage": 4,
+        "attack.HitDamage": 25
+    },
+    {
+        "Action": "AIR_D_DF_FA",
+        "Description": "Throws a light fire ball in the air",
+        "attack.GiveEnergy": 5,
+        "attack.GuardAddEnergy": 10,
+        "attack.HitAddEnergy": 5,
+        "attack.GuardDamage": 0,
+        "attack.HitDamage": 10
+    },
+    {
+        "Action": "AIR_D_DF_FB",
+        "Description": "Throws a heavy fire ball in the air",
+        "attack.GiveEnergy": 30,
+        "attack.GuardAddEnergy": 6,
+        "attack.HitAddEnergy": 15,
+        "attack.GuardDamage": 6,
+        "attack.HitDamage": 30
+    },
+    {
+        "Action": "AIR_F_D_DFA",
+        "Description": "A light punch with forward movement in the air",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 2,
+        "attack.HitAddEnergy": 5,
+        "attack.GuardDamage": 2,
+        "attack.HitDamage": 10
+    },
+    {
+        "Action": "AIR_F_D_DFB",
+        "Description": "A light kick with forward movement in the air",
+        "attack.GiveEnergy": 30,
+        "attack.GuardAddEnergy": 6,
+        "attack.HitAddEnergy": 15,
+        "attack.GuardDamage": 4,
+        "attack.HitDamage": 20
+    },
+    {
+        "Action": "AIR_D_DB_BA",
+        "Description": "A hard punch with forward movement in the air",
+        "attack.GiveEnergy": 10,
+        "attack.GuardAddEnergy": 2,
+        "attack.HitAddEnergy": 5,
+        "attack.GuardDamage": 2,
+        "attack.HitDamage": 15
+    },
+    {
+        "Action": "AIR_D_DB_BB",
+        "Description": "A hard kick with forward movement in the air",
+        "attack.GiveEnergy": 30,
+        "attack.GuardAddEnergy": 10,
+        "attack.HitAddEnergy": 15,
+        "attack.GuardDamage": 8,
+        "attack.HitDamage": 40
+    },
+    {
+        "Action": "STAND_D_DF_FC",
+        "Description": "Throws a special fire ball",
+        "attack.GiveEnergy": 60,
+        "attack.GuardAddEnergy": 30,
+        "attack.HitAddEnergy": 30,
+        "attack.GuardDamage": 30,
+        "attack.HitDamage": 120
+    }
+]
